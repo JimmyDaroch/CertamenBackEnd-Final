@@ -1,0 +1,12 @@
+<!-- core/templates/core/404.html -->
+{% extends 'core/base.html' %}
+
+{% block title %}Página no encontrada{% endblock %}
+
+{% block content %}
+<div class="container text-center py-5">
+    <h1 class="display-4">404 - Página no encontrada</h1>
+    <p>Lo sentimos, la página que estás buscando no existe.</p>
+    <a href="{% url 'core:home' %}" class="btn btn-primary">Volver a la página de inicio</a>
+</div>
+{% endblock %}
